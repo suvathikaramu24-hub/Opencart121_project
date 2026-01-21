@@ -1,0 +1,12 @@
+testCases\TC003_Verify_LoginDDT.class
+pageObjects\HomePage.class
+pageObjects\MyAccountPage.class
+utilities\ExtentReportUtil.class
+testBase\BaseClass.class
+pageObjects\RegistrationPage.class
+utilities\ExcelUtils.class
+testCases\TC001_AccountRegistrationTest.class
+pageObjects\LoginPage.class
+pageObjects\BasePage.class
+testCases\TC002_Verify_LoginTest.class
+utilities\DataProviders.class

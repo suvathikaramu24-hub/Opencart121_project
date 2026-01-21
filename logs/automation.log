@@ -1,0 +1,206 @@
+19:17:10.059 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:16)oggger - *** Starting AccountRegistrationTest ***
+19:17:10.623 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:20)oggger - ---Register an account---
+19:17:12.543 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:33)oggger - ---Validating confirmation message---
+19:17:12.628 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:42)oggger - *** Finished AccountRegistrationTest ***
+19:20:49.255 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+19:20:49.776 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+19:20:51.179 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+19:20:51.215 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:43)oggger - *** Finished AccountRegistrationTest ***
+20:45:12.880 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+20:45:13.434 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+20:45:14.692 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+20:45:14.725 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+20:51:07.196 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+20:51:07.741 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+20:51:09.011 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+20:51:09.042 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+20:52:05.662 [TestNG-tests-3] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+20:52:05.662 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+20:52:05.662 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+20:52:06.542 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+20:52:06.654 [TestNG-tests-3] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+20:52:06.686 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+20:52:08.817 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+20:52:08.859 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+20:52:09.026 [TestNG-tests-3] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+20:52:09.068 [TestNG-tests-3] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+20:52:09.143 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+20:52:09.197 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+21:03:39.758 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+21:03:40.240 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+21:03:41.482 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+21:03:41.519 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+21:04:01.854 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:18)oggger - *** Starting AccountRegistrationTest ***
+21:04:02.319 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:22)oggger - ---Register an account---
+21:04:02.850 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:35)oggger - ---Validating confirmation message---
+21:04:03.804 [main] INFO  testCases.AccountRegistrationTest.testRegistration(AccountRegistrationTest.java:44)oggger - *** Finished AccountRegistrationTest ***
+17:48:53.864 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:14)oggger - *** Starting Login Test ***
+20:22:58.143 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+20:22:59.800 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+20:22:59.886 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+17:23:03.528 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+17:23:04.335 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:23:05.027 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+17:23:08.367 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:19.006 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:19.021 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:20.383 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:20.713 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:23:20.720 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:22.169 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:22.603 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:23:22.608 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:33.947 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:33.947 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:23:33.947 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:35.768 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:36.060 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:23:36.065 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:23:47.259 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:23:47.259 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:25:39.483 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:25:41.146 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:25:41.492 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:25:41.499 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:25:42.675 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:25:42.987 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:25:44.503 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:25:44.856 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:25:44.861 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:25:55.298 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:25:55.298 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:25:55.298 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:25:56.672 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:25:57.023 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+17:25:57.027 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+17:26:07.479 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+17:26:07.479 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+20:50:21.708 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+20:50:22.334 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+20:50:24.547 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+20:50:24.602 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+20:50:30.865 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+20:50:31.772 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+20:50:32.486 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+16:55:27.055 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:55:29.201 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:55:29.714 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+16:55:29.799 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:55:31.712 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:55:32.379 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:55:34.434 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:55:35.032 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+16:55:35.050 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:55:46.183 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:55:46.183 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+16:55:46.183 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:55:47.821 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:55:48.203 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+16:55:48.211 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+16:56:00.035 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+16:56:00.035 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+16:59:09.714 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+16:59:10.549 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:00:43.941 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+17:00:46.120 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:00:46.197 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+17:53:10.681 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+17:53:11.129 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+17:53:12.358 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+17:53:12.407 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+17:53:14.199 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+17:53:14.776 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:53:15.594 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+17:53:49.571 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+17:53:50.200 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+17:53:51.786 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+17:53:51.829 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+17:53:53.839 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+17:53:55.596 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:53:55.636 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+17:54:30.733 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+17:54:31.348 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+17:54:32.864 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+17:54:32.957 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+17:54:35.095 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+17:54:35.772 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+17:54:36.565 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+18:00:15.654 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+18:00:16.320 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+18:00:18.753 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+18:00:18.795 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+18:01:22.924 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+18:01:23.578 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+18:01:24.911 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+18:01:24.935 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+18:02:16.261 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+18:02:17.072 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+18:02:19.376 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+18:02:19.494 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+20:56:33.876 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+20:56:34.409 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+20:56:36.024 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+20:56:36.074 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+20:56:37.735 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+20:56:38.491 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+20:56:39.269 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+20:57:42.547 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+20:57:43.494 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+20:57:45.132 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+20:57:45.184 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+20:57:50.191 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+20:57:51.630 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+20:57:51.735 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+20:57:57.068 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:57:58.426 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:57:58.754 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+20:57:58.760 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:58:00.207 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:58:01.251 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:58:02.785 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:58:03.053 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+20:58:03.057 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:58:14.132 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:58:14.132 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+20:58:14.136 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:58:15.682 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:58:15.972 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+20:58:15.977 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:29)oggger - *** Starting TC003_Verify_LoginDDT ***
+20:58:27.373 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:42)oggger - ---- Validating LoginDDT Test ----
+20:58:27.373 [main] INFO  testCases.TC003_Verify_LoginDDT.testLoginDDT(TC003_Verify_LoginDDT.java:77)oggger - *** finished TC003_Verify_LoginDDT ***
+21:10:37.222 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+21:10:38.266 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+21:10:40.013 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+21:10:40.062 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+21:10:45.291 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+21:10:46.710 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+21:10:46.763 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+18:13:36.779 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+18:13:37.491 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+18:49:19.380 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+18:49:20.048 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+18:49:22.014 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+18:49:22.051 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+18:49:24.248 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+18:49:24.856 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+18:51:38.000 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+18:51:38.512 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+18:51:39.822 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+18:51:39.861 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+18:51:42.417 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+18:51:43.932 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+18:51:43.965 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+19:05:39.564 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+19:05:40.005 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+19:05:41.277 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+19:05:41.313 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+19:05:43.571 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+19:05:45.348 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+19:05:45.392 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
+19:06:14.721 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:17)oggger - *** Starting TC001_AccountRegistrationTest ***
+19:06:15.271 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:21)oggger - ---Register an account---
+19:06:16.732 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:34)oggger - ---Validating confirmation message---
+19:06:16.770 [main] INFO  testCases.TC001_AccountRegistrationTest.testRegistration(TC001_AccountRegistrationTest.java:43)oggger - *** Finished TC001_AccountRegistrationTest ***
+19:06:19.054 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:18)oggger - *** Starting TC002_Verify_LoginTest ***
+19:06:20.412 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:28)oggger - ---- Validating Login Test ----
+19:06:20.452 [main] INFO  testCases.TC002_Verify_LoginTest.LoginTest(TC002_Verify_LoginTest.java:37)oggger - *** Finished TC002_Verify_LoginTest ***
